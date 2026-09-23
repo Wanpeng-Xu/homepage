@@ -142,8 +142,8 @@ window.siteContent = {
       date: '2026-06-18',
       title: 'From Reliable LLMs to Instructional Agents: Bridging NAIRR Research and Large-Scale Classroom Implementation',
       event: 'NAIRR Pilot Classroom Expansion Conference (CRA), Orlando, FL',
-      type: 'Talk',
-      links: { Event: 'https://cra.org/events/nairr-pilot-classroom-expansion-conference-research-emerging-large/' }
+      type: 'Conference talk',
+      links: {}
     },
     {
       date: '2026-06-24',

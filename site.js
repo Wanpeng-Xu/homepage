@@ -18,7 +18,7 @@
     if (/^https?:/.test(url) && new URL(url).origin !== location.origin) { a.target = '_blank'; a.rel = 'noopener'; }
     return a;
   };
-  const LINK_ORDER = ['paper', 'arxiv', 'code', 'project', 'video', 'slides', 'event'];
+  const LINK_ORDER = ['paper', 'arxiv', 'code', 'project', 'video', 'slides'];
   const linkRow = (links) => {
     const row = el('p', null, 'links');
     Object.entries(links || {})
