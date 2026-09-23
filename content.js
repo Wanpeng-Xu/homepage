@@ -139,6 +139,13 @@ window.siteContent = {
       links: { Video: 'https://underline.io/lecture/147149-instructional-agents-reducing-teaching-faculty-workload-through-multi-agent-instructional-design' }
     },
     {
+      date: '2026-06-18',
+      title: 'From Reliable LLMs to Instructional Agents: Bridging NAIRR Research and Large-Scale Classroom Implementation',
+      event: 'NAIRR Pilot Classroom Expansion Conference (CRA), Orlando, FL',
+      type: 'Talk',
+      links: { Event: 'https://cra.org/events/nairr-pilot-classroom-expansion-conference-research-emerging-large/' }
+    },
+    {
       date: '2026-06-24',
       title: 'Perspectives from Individuals with ADHD in Engineering: A Journey Across Student, Faculty & Industry',
       event: 'ASEE Annual Conference 2026, Charlotte, NC',
